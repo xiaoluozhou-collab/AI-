@@ -1,0 +1,6 @@
+{
+  "name": "帧序 · 摄影大展多图智能切分",
+  "description": "参考国际摄影大展构图美学，在一张照片上一次性发现并标注多组构图切图位置，支持纪实与社媒双模式预选、交互微调与点击高清生成。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
